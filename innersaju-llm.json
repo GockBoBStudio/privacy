@@ -14,7 +14,8 @@
           "kind": "model",
           "hf": {
             "repo": "litert-community/gemma-4-E2B-it-litert-lm",
-            "file": "gemma-4-E2B-it.litertlm"
+            "file": "gemma-4-E2B-it.litertlm",
+            "revision": "c6a1202a829ddd234650c1adaebfa7215c935c8b"
           }
         }
       ]
